@@ -12,21 +12,25 @@ My work spans Machine Learning research, HPC, GPU acceleration, optimization alg
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=jwtkeeble&show_icons=true&theme=dark&hide_rank=true#gh-dark-mode-only" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jwtkeeble&layout=compact&theme=dark#gh-dark-mode-only" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=jwtkeeble&show_icons=true&theme=dark&hide_rank=true">
+    <img height="170" alt="GitHub stats for jwtkeeble" src="https://github-readme-stats.vercel.app/api?username=jwtkeeble&show_icons=true&hide_rank=true" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=jwtkeeble&layout=compact&theme=dark">
+    <img height="170" alt="Most used languages for jwtkeeble" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jwtkeeble&layout=compact" />
+  </picture>
 </p>
-
----
 
 ## 🏆 Highlights
 
 - **PyTorch Pace-Setter Award 2023** — awarded by the [PyTorch Foundation](https://pytorch.org/ecosystem/contributor-awards-2023/#:~:text=PYTORCH%20PACE%2DSETTER,James%20Keeble) for excellence in high-level contributions to the PyTorch ecosystem
-- **10,000× System Scaling & Optimization** — Co-authored a high-performance simulation package to estimate the quantum resources of wavefunctions in the computational basis, leading the native GPU-acceleration architecture; developed custom **CUDA.jl kernels** that expanded supported system sizes by **10,000×** and slashed execution walltimes from **months to hours**.
-  *(Status: Codebase currently proprietary; scheduled for open-source release upon publication of the corresponding research article)*
-- **First application of ML to nuclear structure calculations** — published in peer-reviewed journals and presented at international conferences across Europe and the US
+- **Scaling from 24 to 44 qubits** — co-authored a high-performance simulation package to estimate the quantum resources of wavefunctions in the computational basis, leading the native GPU-acceleration architecture
+  - Developed custom **CUDA.jl kernels** and re-engineered the **MCMC sampling scheme**, extending tractable systems from 24 to 44 qubits and the sampled basis from 10⁵ to 10⁹ states (10,000×)
+  - Reduced execution walltimes from **months to hours**
+  - *Status: proprietary for now; open-source release planned upon publication of the corresponding research article*
+- **First application of ML to nuclear structure calculations (2019)** — published in peer-reviewed journals and presented at international conferences across Europe and the US
 - **170+ citations** | h-index 6 | i10-index 3
-
----
 
 ## 🛠️ Tech Stack
 
@@ -52,36 +56,33 @@ My work spans Machine Learning research, HPC, GPU acceleration, optimization alg
 ![SLURM](https://img.shields.io/badge/SLURM-HPC-0078D4?style=flat)
 ![CI](https://img.shields.io/badge/CI%2FCD-GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 
----
-
 ## 📌 Featured Projects
 
 ### 🔬 [Second Order Optimization NQS](https://github.com/jwtkeeble/second-order-optimization-NQS)
 
 High-performance optimization framework for Neural Quantum States (NQS).
-- Implemented scalable second-order optimization strategies including **KFAC** and **Stochastic Reconfiguration**.
-- Engineered a novel optimization strategy called **Decisional Gradient Descent** (motivated by Game Theory), which improves numerical optimization over Stochastic Reconfiguration.
 
-Companion code for a published paper: Drissi, M., et al. ["Second-order optimization strategies for neural network quantum states."](https://doi.org/10.1098/rsta.2024.0057) Philosophical Transactions A 382.2275 (2024): 20240057.
+- Implemented scalable second-order optimization strategies, including **KFAC** and **Stochastic Reconfiguration**.
+- Developed a novel optimization strategy, **Decisional Gradient Descent** (motivated by Game Theory), which improves on Stochastic Reconfiguration.
 
----
+Companion code for the published paper: Drissi, M., Keeble, J. W. T., Rozalén Sarmiento, J., and Rios, A. ["Second-order optimization strategies for neural network quantum states."](https://doi.org/10.1098/rsta.2024.0057) *Philosophical Transactions of the Royal Society A* 382.2275 (2024): 20240057.
 
 ### ⚛️ [Machine Learning the Deuteron](https://github.com/jwtkeeble/machine-learning-the-deuteron)
 
 The first open-source application of Machine Learning to nuclear structure calculations.
-- Engineered the first application of neural networks in representing nuclear many-body systems - the deuteron.
-- Demonstrated that neural networks can represent nuclear wavefunctions to high degrees of accuracy.
 
-Companion code for the published paper: Keeble, J. W. T., and A. Rios. ["Machine learning the deuteron."](https://www.sciencedirect.com/science/article/pii/S0370269320305463) Physics Letters B 809 (2020): 135743.
+- Pioneered the use of neural networks to represent nuclear many-body systems, starting with the deuteron.
+- Demonstrated that neural networks can represent nuclear wavefunctions to a high degree of accuracy.
 
----
+Companion code for the published paper: Keeble, J. W. T., and Rios, A. ["Machine learning the deuteron."](https://www.sciencedirect.com/science/article/pii/S0370269320305463) *Physics Letters B* 809 (2020): 135743.
 
-## 📄 Select Publications [Full List on my Google Scholar profile](https://scholar.google.com/citations?user=XednZsIAAAAJ&hl=en)
+## 📄 Select Publications
 
-- **Keeble, Lovato, Robin** — *"Neural Quantum States in Non-Stabilizer Regimes: Benchmarks with Atomic Nuclei"* — arXiv:2603.28646 (2026)
-- **Drissi, Keeble, Rozalén Sarmiento, Rios** — *"Second-order optimization strategies for neural network quantum states"* — Phil. Trans. R. Soc. A 382, 20240057 (2024)
+[Full list on Google Scholar](https://scholar.google.com/citations?user=XednZsIAAAAJ&hl=en)
 
----
+- Keeble, J. W. T., Lovato, A., and Robin, C. ["Neural Quantum States in Non-Stabilizer Regimes: Benchmarks with Atomic Nuclei."](https://arxiv.org/abs/2603.28646) arXiv:2603.28646 (2026).
+- Drissi, M., Keeble, J. W. T., Rozalén Sarmiento, J., and Rios, A. ["Second-order optimization strategies for neural network quantum states."](https://doi.org/10.1098/rsta.2024.0057) *Philosophical Transactions of the Royal Society A* 382, 20240057 (2024).
+- Keeble, J. W. T., and Rios, A. ["Machine learning the deuteron."](https://www.sciencedirect.com/science/article/pii/S0370269320305463) *Physics Letters B* 809, 135743 (2020).
 
 ## 💼 Experience
 
@@ -93,4 +94,4 @@ Companion code for the published paper: Keeble, J. W. T., and A. Rios. ["Machine
 
 ---
 
-*Open to ML Engineering, Research Engineering, and Scientific Computing roles — particularly in ML/AI, HPC, or quantitative research.*
+*Open to ML Engineering, Research Engineering, and Scientific Computing roles, particularly in ML/AI, HPC, or quantitative research. Get in touch via [LinkedIn](https://linkedin.com/in/james-keeble-0442803b1).*
