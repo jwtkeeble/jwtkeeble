@@ -94,4 +94,4 @@ Companion code for the published paper: Keeble, J. W. T., and Rios, A. ["Machine
 
 ---
 
-*Open to ML Engineering, Research Engineering, and Scientific Computing roles, particularly in ML/AI, HPC, or quantitative research. Get in touch via [LinkedIn](https://linkedin.com/in/james-keeble-0442803b1).*
+*Open to ML Engineering, Research Engineering, and Scientific Computing roles, particularly in ML/AI, HPC, or quantitative research. Get in touch via [LinkedIn](https://linkedin.com/in/james-wt-keeble).*
