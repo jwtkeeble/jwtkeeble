@@ -2,7 +2,7 @@
 
 **Research Engineer / Research Scientist • Machine Learning • GPU Computing • Computational Physics**
 
-I design neural networks and optimisers for quantum many-body problems, and build the GPU-accelerated software that makes them scale, using **PyTorch, JAX, Julia and CUDA**. Most recently, I helped scale a quantum simulation package to far larger systems.
+I design neural networks and optimisers for quantum many-body problems, and build the GPU-accelerated software that makes them scale, using **PyTorch, JAX, Julia and CUDA**. Most recently, I helped scale a quantum simulation package from 24 to 44 qubits, cutting runtimes from months to hours.
 
 **Open to Research Engineer and Research Scientist roles in the UK.** [Message me on LinkedIn](https://linkedin.com/in/james-wt-keeble)
 
