@@ -63,7 +63,7 @@ Testing what makes a quantum state hard for a neural network to learn. Built wit
 | Area | Tools |
 |---|---|
 | Machine learning | PyTorch, JAX, Equinox, Optax, Orbax |
-| Languages and GPU | Python, Julia, CUDA, Bash |
+| Languages and GPU | Python, Julia, CUDA.jl, Bash |
 | Systems and tools | Linux, Git, SLURM (HPC), GitHub Actions (CI/CD) |
 
 <picture>
