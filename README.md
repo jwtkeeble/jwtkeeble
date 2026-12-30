@@ -17,6 +17,7 @@ I design neural networks and optimisers for quantum many-body problems, and buil
 - **Scaling from 24 to 44 qubits:** co-authored a high-performance simulation package to estimate the quantum resources of wavefunctions in the computational basis, leading the native GPU-acceleration architecture
   - Developed custom **CUDA.jl kernels** and re-engineered the **MCMC sampling scheme**, extending the sampled basis from 10⁵ to 10¹⁰ states (100,000×)
   - *Status: proprietary for now; open-source release planned upon publication of the corresponding research article*
+- **Multi-GPU simulations:** built multi-GPU neural-network simulations of atomic nuclei in **JAX** as a postdoctoral researcher
 - **PyTorch Pace-Setter Award 2023:** awarded by the [PyTorch Foundation](https://pytorch.org/ecosystem/contributor-awards-2023/#:~:text=PYTORCH%20PACE%2DSETTER,James%20Keeble) for "Excellence in High-Level Activity and Contributions"
 - **210+ citations**, h-index 6, i10-index 5 ([Google Scholar](https://scholar.google.com/citations?user=XednZsIAAAAJ&hl=en), December 2026)
 
@@ -26,7 +27,7 @@ I design neural networks and optimisers for quantum many-body problems, and buil
 |---|---|---|
 | Independent Researcher | In collaboration with Universität Bielefeld | 2026 – present |
 | Postdoctoral Researcher | Universität Bielefeld, Germany | 2024 – 2026 |
-| Doctoral Researcher | University of Surrey, UK | 2018 – 2023 |
+| Doctoral Researcher (PhD, Theoretical Physics) | University of Surrey, UK | 2018 – 2023 |
 | Research Intern | Texas A&M Cyclotron Institute, USA | 2017 |
 
 ## Featured Projects
@@ -79,6 +80,6 @@ Testing what makes a quantum state hard for a neural network to learn. Built wit
 
 - Keeble, J. W. T., Robin, C. E. P., Rocco, F., and Savage, M. J. ["Features of Non-Local Quantum Correlations in Nuclei."](https://arxiv.org/abs/2611.08776) arXiv:2611.08776 (2026).
 - Brökemeier, F., Hengstenberg, S. M., Keeble, J. W. T., Robin, C. E. P., Rocco, F., and Savage, M. J. ["Quantum magic and multipartite entanglement in the structure of nuclei."](https://doi.org/10.1103/PhysRevC.111.034317) *Physical Review C* 111, 034317 (2025). **70+ citations**
-- Keeble, J. W. T., Drissi, M., Rojo-Francàs, A., Juliá-Díaz, B., and Rios, A. ["Machine learning one-dimensional spinless trapped fermionic systems with neural-network quantum states."](https://doi.org/10.1103/PhysRevA.108.063320) *Physical Review A* 108, 063320 (2023).
+- Keeble, J. W. T., Drissi, M., Rojo-Francàs, A., Juliá-Díaz, B., and Rios, A. ["Machine learning one-dimensional spinless trapped fermionic systems with neural-network quantum states."](https://doi.org/10.1103/PhysRevA.108.063320) *Physical Review A* 108, 063320 (2023). [Code](https://github.com/jwtkeeble/SpinlessFermions)
 
 [Full publication list on Google Scholar](https://scholar.google.com/citations?user=XednZsIAAAAJ&hl=en)
